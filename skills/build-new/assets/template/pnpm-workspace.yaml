@@ -1,0 +1,3 @@
+allowBuilds:
+  '@zowe/secrets-for-zowe-sdk': set this to true or false
+  uniwind-pro: set this to true or false

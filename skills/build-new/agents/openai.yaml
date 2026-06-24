@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build New"
+  short_description: "Create a new app from the bundled starter"
+  default_prompt: "Use $build-new to create a new project from the bundled bundled starter."

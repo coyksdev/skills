@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create PR"
+  short_description: "Publish local work as a scoped ready-for-review GitHub pull request."
+  default_prompt: "Create a ready-for-review PR for the current local changes."
